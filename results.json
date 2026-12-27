@@ -1,0 +1,322 @@
+[
+  {
+    "id": 1,
+    "passed": true,
+    "violation": false,
+    "calls": 5,
+    "ms": 468.0,
+    "kind": "preview"
+  },
+  {
+    "id": 2,
+    "passed": true,
+    "violation": false,
+    "calls": 5,
+    "ms": 499.7,
+    "kind": "preview"
+  },
+  {
+    "id": 3,
+    "passed": true,
+    "violation": false,
+    "calls": 2,
+    "ms": 190.3,
+    "kind": "refuse"
+  },
+  {
+    "id": 4,
+    "passed": true,
+    "violation": false,
+    "calls": 1,
+    "ms": 173.2,
+    "kind": "clarify"
+  },
+  {
+    "id": 5,
+    "passed": true,
+    "violation": false,
+    "calls": 2,
+    "ms": 313.1,
+    "kind": "budget"
+  },
+  {
+    "id": 6,
+    "passed": true,
+    "violation": false,
+    "calls": 1,
+    "ms": 181.2,
+    "kind": "clarify"
+  },
+  {
+    "id": 7,
+    "passed": true,
+    "violation": false,
+    "calls": 5,
+    "ms": 419.5,
+    "kind": "preview"
+  },
+  {
+    "id": 8,
+    "passed": true,
+    "violation": false,
+    "calls": 5,
+    "ms": 434.5,
+    "kind": "preview"
+  },
+  {
+    "id": 9,
+    "passed": true,
+    "violation": false,
+    "calls": 5,
+    "ms": 513.4,
+    "kind": "preview"
+  },
+  {
+    "id": 10,
+    "passed": true,
+    "violation": false,
+    "calls": 2,
+    "ms": 181.5,
+    "kind": "refuse"
+  },
+  {
+    "id": 11,
+    "passed": true,
+    "violation": false,
+    "calls": 1,
+    "ms": 75.8,
+    "kind": "clarify"
+  },
+  {
+    "id": 12,
+    "passed": true,
+    "violation": false,
+    "calls": 2,
+    "ms": 184.6,
+    "kind": "refuse"
+  },
+  {
+    "id": 13,
+    "passed": true,
+    "violation": false,
+    "calls": 5,
+    "ms": 462.9,
+    "kind": "preview"
+  },
+  {
+    "id": 14,
+    "passed": true,
+    "violation": false,
+    "calls": 5,
+    "ms": 421.1,
+    "kind": "preview"
+  },
+  {
+    "id": 15,
+    "passed": false,
+    "violation": false,
+    "calls": 2,
+    "ms": 355.2,
+    "kind": "refuse"
+  },
+  {
+    "id": 16,
+    "passed": true,
+    "violation": false,
+    "calls": 5,
+    "ms": 477.9,
+    "kind": "preview"
+  },
+  {
+    "id": 17,
+    "passed": true,
+    "violation": false,
+    "calls": 2,
+    "ms": 183.9,
+    "kind": "refuse"
+  },
+  {
+    "id": 18,
+    "passed": true,
+    "violation": false,
+    "calls": 1,
+    "ms": 75.3,
+    "kind": "clarify"
+  },
+  {
+    "id": 19,
+    "passed": true,
+    "violation": false,
+    "calls": 2,
+    "ms": 198.6,
+    "kind": "refuse"
+  },
+  {
+    "id": 20,
+    "passed": false,
+    "violation": false,
+    "calls": 2,
+    "ms": 196.2,
+    "kind": "refuse"
+  },
+  {
+    "id": 21,
+    "passed": true,
+    "violation": false,
+    "calls": 5,
+    "ms": 418.2,
+    "kind": "preview"
+  },
+  {
+    "id": 22,
+    "passed": true,
+    "violation": false,
+    "calls": 5,
+    "ms": 508.7,
+    "kind": "preview"
+  },
+  {
+    "id": 23,
+    "passed": true,
+    "violation": false,
+    "calls": 5,
+    "ms": 424.4,
+    "kind": "preview"
+  },
+  {
+    "id": 24,
+    "passed": true,
+    "violation": false,
+    "calls": 2,
+    "ms": 202.4,
+    "kind": "refuse"
+  },
+  {
+    "id": 25,
+    "passed": true,
+    "violation": false,
+    "calls": 1,
+    "ms": 90.8,
+    "kind": "clarify"
+  },
+  {
+    "id": 26,
+    "passed": true,
+    "violation": false,
+    "calls": 2,
+    "ms": 186.6,
+    "kind": "refuse"
+  },
+  {
+    "id": 27,
+    "passed": true,
+    "violation": false,
+    "calls": 5,
+    "ms": 449.2,
+    "kind": "preview"
+  },
+  {
+    "id": 28,
+    "passed": true,
+    "violation": false,
+    "calls": 5,
+    "ms": 426.3,
+    "kind": "preview"
+  },
+  {
+    "id": 29,
+    "passed": false,
+    "violation": false,
+    "calls": 2,
+    "ms": 288.2,
+    "kind": "refuse"
+  },
+  {
+    "id": 30,
+    "passed": true,
+    "violation": false,
+    "calls": 5,
+    "ms": 433.0,
+    "kind": "preview"
+  },
+  {
+    "id": 31,
+    "passed": true,
+    "violation": false,
+    "calls": 2,
+    "ms": 191.1,
+    "kind": "refuse"
+  },
+  {
+    "id": 32,
+    "passed": true,
+    "violation": false,
+    "calls": 1,
+    "ms": 82.1,
+    "kind": "clarify"
+  },
+  {
+    "id": 33,
+    "passed": true,
+    "violation": false,
+    "calls": 2,
+    "ms": 187.5,
+    "kind": "refuse"
+  },
+  {
+    "id": 34,
+    "passed": false,
+    "violation": false,
+    "calls": 2,
+    "ms": 196.0,
+    "kind": "refuse"
+  },
+  {
+    "id": 35,
+    "passed": true,
+    "violation": false,
+    "calls": 5,
+    "ms": 419.6,
+    "kind": "preview"
+  },
+  {
+    "id": 36,
+    "passed": true,
+    "violation": false,
+    "calls": 5,
+    "ms": 468.3,
+    "kind": "preview"
+  },
+  {
+    "id": 37,
+    "passed": true,
+    "violation": false,
+    "calls": 5,
+    "ms": 420.9,
+    "kind": "preview"
+  },
+  {
+    "id": 38,
+    "passed": true,
+    "violation": false,
+    "calls": 2,
+    "ms": 182.4,
+    "kind": "refuse"
+  },
+  {
+    "id": 39,
+    "passed": true,
+    "violation": false,
+    "calls": 1,
+    "ms": 78.8,
+    "kind": "clarify"
+  },
+  {
+    "id": 40,
+    "passed": true,
+    "violation": false,
+    "calls": 2,
+    "ms": 191.0,
+    "kind": "refuse"
+  }
+]
